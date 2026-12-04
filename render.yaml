@@ -1,0 +1,42 @@
+# Render Blueprint — TripMate AI (API + Next.js UI)
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: tripmate-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile.api
+    plan: free
+    healthCheckPath: /health/live
+    envVars:
+      - key: API_HOST
+        value: 0.0.0.0
+      - key: DATABASE_URL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        sync: false
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: AVIATION_STACK_API_KEY
+        sync: false
+      - key: AUTH_JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        fromService:
+          type: web
+          name: tripmate-web
+          envVarKey: RENDER_EXTERNAL_URL
+
+  - type: web
+    name: tripmate-web
+    runtime: docker
+    dockerfilePath: ./frontend/Dockerfile
+    dockerContext: ./frontend
+    plan: free
+    envVars:
+      - key: API_URL
+        fromService:
+          type: web
+          name: tripmate-api
+          envVarKey: RENDER_EXTERNAL_URL

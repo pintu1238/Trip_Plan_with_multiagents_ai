@@ -1,0 +1,1 @@
+"""TripMate FastAPI application package."""

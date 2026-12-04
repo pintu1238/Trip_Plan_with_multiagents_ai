@@ -1,0 +1,459 @@
+/* Tablet & desktop: 601px – 1500px */
+
+/* —— Shared layout width —— */
+@media (min-width: 601px) and (max-width: 1500px) {
+  .app-container.landing-page {
+    padding-top: 0;
+  }
+
+  .app-container,
+  .app-topbar,
+  .marketing-header-inner,
+  .marketing-header-inner--pro {
+    width: min(1200px, calc(100% - clamp(28px, 4.5vw, 56px)));
+  }
+
+  .marketing-footer-inner {
+    width: min(1200px, calc(100% - clamp(28px, 4.5vw, 56px)));
+  }
+
+  .landing-page {
+    padding-bottom: clamp(48px, 6vw, 72px);
+  }
+
+  .landing-section {
+    margin-bottom: clamp(44px, 6vw, 80px);
+  }
+}
+
+/* —— Small tablet: 601–767px —— */
+@media (min-width: 601px) and (max-width: 767px) {
+  .app-container:not(.landing-page) {
+    padding: 36px 0 28px;
+  }
+
+  .app-container.landing-page {
+    padding-top: 0;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .pipeline {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .quote-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .compare-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .compare-card {
+    padding: 22px 20px;
+  }
+
+  .curated-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .insight-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .access-tiers-grid {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+    gap: 12px;
+  }
+
+  .access-tiers-or {
+    justify-self: center;
+    padding: 4px 0;
+  }
+
+  .access-tier-card {
+    min-height: 0;
+  }
+
+  .reviews-masonry {
+    column-count: 2;
+  }
+
+  .planner-card,
+  .result-section {
+    padding: 22px;
+  }
+
+  .card-header,
+  .result-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .input-area {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .send-btn {
+    width: 100%;
+    min-height: 52px;
+  }
+
+  .result-actions {
+    flex-wrap: wrap;
+  }
+
+  .copy-btn,
+  .download-btn {
+    flex: 1 1 calc(50% - 6px);
+    min-width: 0;
+  }
+
+  .destination-preview-hero {
+    aspect-ratio: 16 / 10;
+    min-height: 240px;
+  }
+
+  .destination-preview-ai-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .destination-preview-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .destination-preview-cta-row .send-btn,
+  .destination-preview-cta-row .copy-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .destination-preview-pills span {
+    font-size: 0.78rem;
+    padding: 5px 10px;
+  }
+
+  .home-cta {
+    gap: 10px;
+  }
+
+  .home-cta-primary,
+  .home-cta-secondary {
+    padding: 13px 18px;
+    font-size: 0.95rem;
+  }
+}
+
+/* —— Tablet: 768–959px —— */
+@media (min-width: 768px) and (max-width: 959px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 16px 12px;
+  }
+
+  .stat-value {
+    font-size: 1.55rem;
+  }
+
+  .pipeline {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .pipeline-node {
+    padding: 18px 14px;
+  }
+
+  .pipeline-node h3 {
+    font-size: 1.05rem;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .quote-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .compare-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .curated-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .destination-card-title {
+    font-size: 1.2rem;
+  }
+
+  .access-tiers-grid {
+    grid-template-columns: 1fr auto 1fr;
+    max-width: min(920px, 100%);
+    gap: 16px;
+  }
+
+  .access-tier-card {
+    min-height: 360px;
+    padding: 22px;
+  }
+
+  .access-tiers-or {
+    font-size: 0.68rem;
+  }
+
+  .reviews-masonry {
+    column-count: 2;
+  }
+
+  .insight-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .marketing-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 24px;
+  }
+
+  .marketing-footer-col--newsletter {
+    grid-column: 1 / -1;
+    max-width: 480px;
+  }
+
+  .planner-card,
+  .result-section {
+    padding: 24px;
+  }
+
+  .input-area {
+    grid-template-columns: 1fr auto;
+    gap: 14px;
+  }
+
+  .send-btn {
+    min-width: 148px;
+    padding: 0 18px;
+  }
+
+  .chat-thread {
+    max-height: min(440px, 52vh);
+  }
+
+  .destination-preview-hero {
+    aspect-ratio: 21 / 10;
+  }
+
+  .destination-preview-ai-bar {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .destination-preview-cta-row {
+    flex-shrink: 0;
+  }
+
+  .app-topbar-inner--full {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+/* —— Small laptop: 960–1199px —— */
+@media (min-width: 960px) and (max-width: 1199px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .pipeline,
+  .feature-grid {
+    gap: 14px;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .quote-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .compare-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .curated-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .reviews-masonry {
+    column-count: 3;
+  }
+
+  .marketing-nav--pro {
+    gap: 4px 16px;
+  }
+
+  .marketing-nav-link {
+    font-size: 0.98rem;
+    padding: 8px 2px;
+  }
+
+  .marketing-auth-btn {
+    min-width: 96px;
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+
+  .marketing-header-inner--pro {
+    gap: 16px 20px;
+  }
+
+  .marketing-footer-grid {
+    grid-template-columns: 1.15fr 1fr 1fr minmax(220px, 1.35fr);
+    gap: 32px 20px;
+  }
+
+  .marketing-footer-col--newsletter {
+    grid-column: auto;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .access-tiers-grid {
+    max-width: 880px;
+  }
+
+  .pricing-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .landing-title {
+    font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+  }
+
+  .insight-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* —— Desktop (capped): 1200–1500px —— */
+@media (min-width: 1200px) and (max-width: 1500px) {
+  .curated-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 17px;
+  }
+
+  .reviews-masonry {
+    column-count: 4;
+  }
+
+  .marketing-header-inner--pro {
+    width: min(1240px, calc(100% - 48px));
+  }
+
+  .app-container,
+  .app-topbar,
+  .marketing-footer-inner {
+    width: min(1200px, calc(100% - 48px));
+  }
+
+  .feature-grid,
+  .pipeline,
+  .quote-grid {
+    gap: 16px;
+  }
+
+  .compare-card {
+    padding: 26px;
+  }
+
+  .landing-lead {
+    font-size: 1.06rem;
+  }
+
+  .destination-preview-hero-content {
+    max-width: 640px;
+  }
+}
+
+/* —— Planner / auth: 601–900px middle band —— */
+@media (min-width: 601px) and (max-width: 900px) {
+  .hero-section h1,
+  .planner-hero h1 {
+    font-size: clamp(1.85rem, 4.2vw, 2.35rem);
+  }
+
+  .guest-banner {
+    padding: 16px 18px;
+  }
+
+  .quick-prompts button {
+    font-size: 0.88rem;
+    padding: 9px 13px;
+  }
+
+  .auth-card {
+    max-width: min(440px, 100%);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .trip-list-item {
+    gap: 12px;
+  }
+}
+
+/* —— 601–1100: home CTA row when space allows —— */
+@media (min-width: 601px) and (max-width: 1100px) {
+  .home-cta {
+    justify-content: center;
+  }
+
+  .pricing-teaser {
+    padding: 28px 20px;
+  }
+
+  .faq-list {
+    max-width: min(720px, 100%);
+  }
+}

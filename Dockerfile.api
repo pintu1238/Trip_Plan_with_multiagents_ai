@@ -1,0 +1,24 @@
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /app
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates libpq5 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY auth ./auth
+COPY db ./db
+COPY tripmate_api ./tripmate_api
+COPY tools ./tools
+COPY migrations ./migrations
+COPY backend.py app.py ./
+
+EXPOSE 8000
+
+CMD ["uvicorn", "tripmate_api.main:app", "--host", "0.0.0.0", "--port", "8000"]

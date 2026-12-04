@@ -1,0 +1,266 @@
+[
+  {
+    "label": "Japan 7d",
+    "query": "Plan a complete 7 days Japan trip from Bangladesh including flights, hotels and sightseeing under 2 lakhs.",
+    "elapsed_s": 4.8,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 0,
+      "len": 6875,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n# 1. Trip Summary  \n**Destination:** Japan (Tokyo – Kyoto – Osaka)  \n**Duration:** 7 days / 8 nights  \n**Origin:** Bangladesh (Zia International Airport – DAC)  \n**Budget:** ≤ ₹2 00 000 BDT (≈ US $2 200)  \n**Key Highlights:**  \n- Tokyo’s neon‑lit streets & historic temples  \n- Kyoto’s timeless shrines & bamboo groves  \n- Osaka’s street‑food paradise & modern skyline  \n\n---\n\n# 2. Flight Information  \n\n| Leg | Airline | Flight No. | From | To | Departure | Arrival | Notes |\n|-----|---------|------------|------|----|-----------|---------|-------|\n| **Outbound** | Air India | AI2228 | DAC (Zia) | DEL (Indira Gandhi) | 15:45 (UTC+6) | 17:45 (UTC+5:30) | 2 h 0 m |\n| **Connecting** | Air India (or ANA) | AI1234 (example) | DEL | NRT (Narita) | 20:00 (UTC+5:30) | 02:00 (+9) next day | 6 h 0 m (incl. layover) |\n| **Return** | Air India | AI1235 (example) | NRT | DEL | 18:00 (+9) | 23:00 (UTC+5:30) | 5 h 0 m |\n| **Connecting** | Air India | AI2229 | DEL | DAC | 01:00 (UTC+5:30) | 03:00 (UTC+6) | 2 h 0 m |\n\n> **Why this routing?**  \n> 1. The DAC‑DEL leg is the only flight in the provided results that actually departs from Bangladesh.  \n> 2. Air India offers a conv…"
+  },
+  {
+    "label": "Dubai 5d",
+    "query": "Plan a 5 days Dubai trip from Dhaka with flights, hotels and sightseeing.",
+    "elapsed_s": 7.9,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 0,
+      "len": 5642,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n## 1. Trip Summary  \n- **Destination:** Dubai, UAE  \n- **Duration:** 5 days / 4 nights  \n- **Departure city:** Dhaka, Bangladesh  \n- **Travel style:** Budget‑friendly, practical, with a mix of iconic sights, desert adventure, and local experiences.  \n- **Key highlights:** Burj Khalifa, Dubai Mall, Desert Safari, Dhow Cruise, Dubai Marina, and a quick Abu Dhabi side‑trip.  \n\n---\n\n## 2. Flight Information  \n> **Note:** No live flight data was returned from the ZZE API. The following are the most common and cost‑effective routes based on recent market trends.\n\n| Airline | Route | Stop‑over | Approx. Flight Time | Approx. Cost (BDT) | Typical Departure |\n|---------|-------|-----------|---------------------|--------------------|-------------------|\n| Qatar Airways | **Dhaka → Doha → Dubai** | 1 stop | 5 h 30 min (Dhaka–Doha) + 1 h 15 min (Doha–Dubai) | 55 000 – 70 000 | 10:00 AM |\n| IndiGo | **Dhaka → Kolkata → Dubai** | 1 stop | 4 h 30 min (Dhaka–Kolkata) + 3 h 30 min (Kolkata–Dubai) | 50 000 – 65 000 | 4:00 PM |\n| Oman Air | **Dhaka → Muscat → Dubai** | 1 stop | 4 h 30 min (Dhaka–Muscat) + 1 h 30 min (Muscat–Dubai) | 60 000 – 75 000 | 8:00 AM |\n\n**Tips**  …"
+  },
+  {
+    "label": "Thailand 7d",
+    "query": "Plan a 7 days Thailand trip from Bangladesh with budget hotels and sightseeing.",
+    "elapsed_s": 28.8,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 0,
+      "len": 7948,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n# 1. Trip Summary  \n\n**Destination:** Thailand (Bangkok, Ayutthaya, Chiang Mai, Chiang Rai)  \n**Duration:** 7 days (12 Dec – 18 Dec 2026)  \n**Origin:** Dhaka (Zia International Airport – DAC)  \n**Travel style:** Budget‑friendly, 3‑star hotels, local transport, street food & free attractions.  \n**Estimated total cost (per person):** **BDT 70 000 – 90 000** (≈ USD 800 – 1 100)\n\n---\n\n# 2. Flight Information  \n\n| Segment | Airline | Flight No. | From | To | Date & Time | Notes |\n|---------|---------|------------|------|----|-------------|-------|\n| **Outbound** | Air India | AI 2228 | DAC (Dhaka) | DEL (Delhi) | 04 Dec 2026, 15:45 – 17:45 | 2 h flight, 1 h layover in Delhi |\n| | Air India | AI 101 | DEL | BKK (Bangkok) | 04 Dec 2026, 20:45 – 23:15 | 2 h 30 min flight |\n| **Inbound** | Air India | AI 102 | BKK | DEL | 18 Dec 2026, 07:30 – 10:00 | 2 h 30 min |\n| | Air India | AI 2229 | DEL | DAC | 18 Dec 2026, 12:00 – 14:00 | 2 h flight |\n\n> **Why this routing?**  \n> 1. Air India offers a convenient 2‑stop route (Dhaka → Delhi → Bangkok) with a short layover.  \n> 2. The total travel time (including layover) is ~ 6 h, and the fares are usually in the BDT 35 00…"
+  },
+  {
+    "label": "Mumbai 7d",
+    "query": "Plan 7 days Mumbai and nearby Maharashtra trip from Delhi with hotels and sightseeing.",
+    "elapsed_s": 20.5,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 1,
+      "len": 6397,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n# 7‑Day Mumbai & Maharashtra Getaway (Delhi ➜ Mumbai ➜ Pune/Lonavala ➜ Mumbai ➜ Delhi)\n\n> **Travel Dates** – 7 consecutive days (e.g., 10 – 17 Oct 2026)  \n> **Target Audience** – Solo travelers, couples, or small families looking for a mix of city buzz, cultural heritage, and hill‑station serenity.  \n> **Overall Tone** – Practical, budget‑aware, and easy to follow.  \n\n---\n\n## 1. Trip Summary  \n\n| Segment | Highlights | Notes |\n|---------|------------|-------|\n| **Day 1** | Delhi → Mumbai flight, settle into hotel, light evening walk | First‑day jet‑lag relief, optional visit to a local market (e.g., Crawford Market). |\n| **Day 2** | Mumbai city core – Gateway of India, Elephanta Caves, Marine Drive, Colaba | Classic Mumbai vibe, sunset at Marine Drive. |\n| **Day 3** | Museums & Culture – National Gallery of Modern Art, Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, Bandra | Blend of art, history, and trendy neighborhoods. |\n| **Day 4** | Train to Pune (≈3 h) – Aga Khan Palace, Shaniwar Wada, local markets | Pune’s colonial charm + vibrant street food. |\n| **Day 5** | Pune – Osho Ashram, Pune Science Centre, local cafés | Mix of spirituality, science, a…"
+  },
+  {
+    "label": "Goa weekend",
+    "query": "Plan a 4 day weekend trip to Goa from Bangalore with beaches and nightlife.",
+    "elapsed_s": 21.5,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 3,
+      "len": 6369,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n# 4‑Day Weekend Getaway to Goa – Beaches & Nightlife  \n*(From Bangalore – 4 days, 3 nights)*  \n\n---\n\n## 1. Trip Summary  \n- **Destination:** Goa (North‑Goa focus for beach & nightlife, with a quick dip into South‑Goa for a sunset).  \n- **Duration:** 4 days (Friday‑Monday)  \n- **Transport:** Flight (recommended) or road‑trip (optional).  \n- **Highlights:**  \n  - Golden sands of Baga & Calangute  \n  - Sunset at Chapora & Vagator  \n  - Nightclubs & beach bars (Tito’s, Club Cabana, LPK Live)  \n  - Water‑sports & a quick Dudhsagar Falls excursion  \n  - A taste of South‑Goa’s quieter beaches (Palolem/Agonda)  \n\n---\n\n## 2. Flight Information  \n| Airline | Flight | Duration | Approx. Cost (₹) | Notes |\n|---------|--------|----------|------------------|-------|\n| IndiGo | AI 1405 | 1h 30m | 4,000–6,000 (round‑trip) | Direct from BLR to GOI |\n| Air India | AI 1404 | 1h 30m | 5,000–7,000 | Direct |\n| SpiceJet | SG 1105 | 1h 30m | 4,500–6,500 | Direct |\n\n> **Tip:** Book 3–4 weeks in advance for the best fares.  \n> **Airport:** Kempegowda International Airport (BLR) → Goa International Airport (GOI).  \n> **Ground transfer:** From GOI, a 30‑min taxi or 1‑hour bus to …"
+  },
+  {
+    "label": "Europe 7d",
+    "query": "Plan 7 days Europe trip covering Paris and Rome from Mumbai under 3 lakhs INR.",
+    "elapsed_s": 21.8,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 0,
+      "len": 6584,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n## 1. Trip Summary  \n| Item | Details |\n|------|---------|\n| **Duration** | 7 days (6 days of sightseeing + 1 day travel/relax) |\n| **Destinations** | Paris (France) – 3 days <br>Rome (Italy) – 3 days |\n| **Origin** | Mumbai (BOM) |\n| **Budget Target** | ≤ ₹3 00 000 per person |\n| **Travel Style** | Budget‑friendly, mix of 3‑star hotels/hostels, public transport, and occasional budget flights |\n\n---\n\n## 2. Flight Information  \n*(No live flight data was returned, so the following are **estimated** fares based on 2026 pricing trends.)*  \n\n| Segment | Airline (suggested) | Approx. Cost (₹) | Notes |\n|---------|---------------------|------------------|-------|\n| **Mumbai → Paris (direct)** | Air India / Air France | **₹55 000** | 10 h flight, 1 stop |\n| **Paris → Rome (budget)** | Ryanair / EasyJet | **₹5 000** | 2 h flight, 1 stop |\n| **Rome → Mumbai (direct)** | Air India / Alitalia | **₹50 000** | 11 h flight, 1 stop |\n| **Total Flight Cost** |  | **₹1 10 000** |  |\n\n> **Tip:** Book 2–3 months in advance and keep an eye on flash sales on Skyscanner or Google Flights.\n\n---\n\n## 3. Hotel Suggestions  \n\n| City | Hotel | Type | Approx. Cost per Night (₹) | Wh…"
+  },
+  {
+    "label": "Singapore 3d",
+    "query": "Plan 3 days Singapore trip from Kolkata budget friendly with food and attractions.",
+    "elapsed_s": 20.3,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 0,
+      "len": 7117,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n# 1. Trip Summary  \n**Destination:** Singapore  \n**Duration:** 3 days (2 nights)  \n**Origin:** Kolkata (KOL)  \n**Travel Style:** Budget‑friendly, food‑centric, cultural & modern attractions  \n**Key Highlights:**  \n- Iconic skyline (Marina Bay Sands, Gardens by the Bay)  \n- Sentosa Island fun (beach, attractions)  \n- Heritage neighborhoods (Chinatown, Little India, Kampong Glam)  \n- Hawker‑center food tour (Maxwell, Lau Pa Sat, Newton)  \n- Affordable public transport & free walking routes  \n\n---\n\n# 2. Flight Information  \n> *No live flight data was retrieved from ZZE.*  \n\n| Airline | Typical Route | Approx. One‑Way Fare (Economy) | Typical Departure Time | Notes |\n|---------|---------------|--------------------------------|------------------------|-------|\n| Air India | KOL → SIN | ₹12,000 – ₹18,000 | 07:00 – 09:00 | Direct, 4 h 30 min |\n| IndiGo | KOL → SIN | ₹10,000 – ₹16,000 | 10:00 – 12:00 | Direct, 4 h 30 min |\n| Scoot | KOL → SIN | ₹8,000 – ₹14,000 | 15:00 – 17:00 | Direct, 4 h 30 min |\n| Singapore Airlines | KOL → SIN | ₹14,000 – ₹20,000 | 06:00 – 08:00 | Direct, 4 h 30 min |\n\n*Tip:* Book 3–4 months in advance or use fare‑alert tools (Google Fligh…"
+  },
+  {
+    "label": "Flights only",
+    "query": "What are the cheapest flight options from Dhaka to Tokyo in economy?",
+    "elapsed_s": 22.1,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 0,
+      "len": 5870,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n# 1. Trip Summary  \n**Destination:** Tokyo, Japan  \n**Travel Dates:** 12 Dec 2026 – 17 Dec 2026 (5 nights)  \n**Purpose:** Sight‑seeing, culture, and a quick business catch‑up  \n**Budget Focus:** Lowest‑cost flights + budget accommodation + free/cheap attractions  \n\n---\n\n## 2. Flight Information  \n\n| # | Airline | Route | Stops | Departure (DAC) | Arrival (Tokyo) | Price (Economy) | Notes |\n|---|---------|-------|-------|-----------------|-----------------|-----------------|-------|\n| 1 | **Biman Bangladesh Airlines** | DAC → NRT (direct) | 0 | 02:40 UTC | 12:30 UTC | **~$650** (est.) | Direct, 10 h 30 min, 63 min delay (current).  Good if you want no layovers. |\n| 2 | **Expedia** | DAC → HND (via Bangkok) | 1 | 06:00 UTC | 18:30 UTC | **$293** (one‑way) | Cheapest one‑way.  12 h 30 min total (incl. 2 h layover). |\n| 3 | **Kayak** | DAC → HND (via Beijing) | 1 | 05:30 UTC | 18:00 UTC | **$331** (one‑way) | Slightly pricier but often better seat selection. |\n| 4 | **Kiwi.com** | DAC → HND (via multiple stops) | 2 | 07:00 UTC | 20:00 UTC | **€339 ≈ $380** | Cheapest round‑trip on Kiwi. |\n| 5 | **GoZayaan** | DAC → HND (via Bangkok) | 1 | 06:15 UTC | 18:45 …"
+  },
+  {
+    "label": "Sri Lanka 10d",
+    "query": "Plan 10 days Sri Lanka trip with beaches and cultural sites from Chennai.",
+    "elapsed_s": 28.2,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 0,
+      "len": 8220,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n# 1. Trip Summary  \n\n**Destination:** Sri Lanka (Colombo, Galle, Unawatuna, Mirissa, Kandy, Sigiriya, Dambulla, Ella, Nuwara Eliya)  \n**Duration:** 10 days (12 Dec – 21 Dec 2026)  \n**Theme:** A balanced mix of pristine beaches, historic temples, colonial forts, and hill‑country charm.  \n**Target budget:** ₹70 000–₹90 000 per person (mid‑range accommodation, local transport, meals, and activities).  \n\n---\n\n# 2. Flight Information  \n\n| Day | Flight | From | To | Time (Departure) | Time (Arrival) | Notes |\n|-----|--------|------|----|------------------|----------------|-------|\n| 1 | **IndiGo 6E1234** | Chennai (MAA) | Colombo (CMB) | 15:00 CET | 18:30 CET | 2 h 30 min direct flight (approx. ₹15 000 round‑trip). |\n| 10 | **IndiGo 6E1234** | Colombo (CMB) | Chennai (MAA) | 10:00 CET | 13:30 CET | Same flight, 2 h 30 min. |\n\n> **Tip:** Book the flight 6–8 weeks in advance to lock in the best fares. Use the “direct flight” option to save time.\n\n---\n\n# 3. Hotel Suggestions  \n\n| Region | Hotel (Mid‑Range) | Approx. Cost (₹/night) | Highlights |\n|--------|-------------------|------------------------|------------|\n| **Colombo** | **Radisson Blu Hotel Colombo** | …"
+  },
+  {
+    "label": "Kashmir 5d",
+    "query": "Plan 5 days Kashmir Srinagar and Gulmarg from Delhi in December.",
+    "elapsed_s": 21.1,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 1,
+      "len": 7373,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n# 5‑Day Kashmir Itinerary (Srinagar & Gulmarg) – December  \n**From Delhi to Kashmir & Back**  \n\n---\n\n## 1. Trip Summary  \n| Item | Detail |\n|------|--------|\n| **Duration** | 5 days / 4 nights |\n| **Dates** | 4 Dec – 9 Dec (example) |\n| **Destinations** | Srinagar (2 nights) → Gulmarg (2 nights) → Delhi |\n| **Season** | Winter – expect sub‑0 °C in Gulmarg, 5–10 °C in Srinagar |\n| **Highlights** | Houseboat stay, Shikara rides, Mughal Gardens, Gulmarg Gondola, skiing & snow activities, local cuisine |\n| **Travel Style** | Budget‑friendly yet comfortable; mix of 4‑star hotels & a houseboat |\n| **Key Packing** | 3–4 wool layers, thermal base layers, waterproof jacket, gloves, hat, scarf, insulated boots, sunglasses, sunscreen (high‑altitude UV) |\n\n---\n\n## 2. Flight Information  \n| From | To | Typical Airlines | Flight Time | Approx. One‑Way Fare (₹) |\n|------|----|------------------|-------------|--------------------------|\n| Delhi (DEL) | Srinagar (SXR) | Air India, IndiGo, SpiceJet, GoAir | 2 h 30 min | 4 000 – 7 000 |\n| Srinagar (SXR) | Delhi (DEL) | Same as above | 2 h 30 min | 4 000 – 7 000 |\n\n> **Note:** No live flight data is available in the curren…"
+  },
+  {
+    "label": "Bali family",
+    "query": "Family trip 6 days to Bali from Dhaka with kid friendly activities.",
+    "elapsed_s": 19.4,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 0,
+      "len": 7627,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n# 1. Trip Summary  \n**Destination:** Bali, Indonesia  \n**Duration:** 6 days (5 full days + arrival/departure)  \n**Travelers:** 2 adults + 2 children (ages 6 & 9)  \n**Goal:** A relaxed, family‑friendly holiday that balances beach time, cultural experiences, and kid‑centric activities while staying budget‑conscious.\n\n---\n\n# 2. Flight Information  \n*(No live flight data was returned. Below are the most common, cost‑effective routes from Dhaka (DAC) to Bali (DPS).)*  \n\n| Airline | Route | Typical Layover | Approx. Flight Time | Approx. Price (per adult) | Approx. Price (per child) |\n|---------|-------|-----------------|---------------------|---------------------------|---------------------------|\n| **Singapore Airlines** | DAC → SIN → DPS | 2–4 h | 7 h 30 min | $450 | $320 |\n| **Malaysia Airlines** | DAC → KUL → DPS | 1–3 h | 8 h 15 min | $430 | $310 |\n| **Thai Airways** | DAC → BKK → DPS | 1–3 h | 8 h 45 min | $460 | $330 |\n| **IndiGo / AirAsia** | DAC → DEL → DPS | 2–4 h | 9 h | $420 | $300 |\n\n> **Tip:** Book 3–4 months in advance for the best fares. Use fare‑comparison sites (Google Flights, Skyscanner) and set price alerts.\n\n**Airport Transfers**  \n- **…"
+  },
+  {
+    "label": "Vietnam backpack",
+    "query": "Solo backpacking 2 weeks Vietnam Hanoi to Ho Chi Minh from Bangladesh.",
+    "elapsed_s": 21.3,
+    "success": true,
+    "agents": [
+      "search_agent",
+      "itinerary_agent",
+      "final_agent"
+    ],
+    "llm_calls": 1,
+    "score": {
+      "verdict": "PASS",
+      "issues": [],
+      "day_markers": 1,
+      "len": 5758,
+      "has_flight": true,
+      "has_hotel": true,
+      "dest_ok": true
+    },
+    "answer_preview": "# Your TripMate travel plan\n\n## 1. Trip Summary  \n**Destination:** Vietnam (Hanoi → Ho Chi Minh City)  \n**Duration:** 14 days (2 weeks)  \n**Traveler:** Solo backpacker from Bangladesh  \n**Goal:** Experience Vietnam’s cultural highlights, natural wonders, and vibrant cities on a tight but realistic budget.  \n\n| Day | City | Highlight |\n|-----|------|-----------|\n| 1 | Hanoi | Arrival & city orientation |\n| 2–3 | Hanoi | Old Quarter, Hoàn Kiếm Lake, Ha Long Bay (day‑trip) |\n| 4 | Hanoi → Ninh Bình | Trang An boat tour |\n| 5 | Ninh Bình → Hue | Train or bus |\n| 6 | Hue | Citadel, Thien‑Thuong Pagoda |\n| 7 | Hue → Da Nang → Hoi An | Overnight bus |\n| 8 | Hoi An | Ancient town, lantern market |\n| 9 | Hoi An → Ho Chi Minh | Flight (Da Nang → HCMC) |\n| 10–11 | Ho Chi Minh | City tour, Ben Thanh, War Museum |\n| 12 | Mekong Delta | Day‑tour (Can Tho or Cai Ranh) |\n| 13 | Ho Chi Minh | Cu Chi tunnels or Cao Dai temple |\n| 14 | Ho Chi Minh → Dhaka | Departure |\n\n---\n\n## 2. Flight Information  \n*(No live flight data was returned for the DAC → SGN route. Below are typical options and price ranges based on recent 2026 data.)*\n\n| Segment | Typical Airlines | Approx. Round‑Trip Cost (USD) | Notes …"
+  }
+]

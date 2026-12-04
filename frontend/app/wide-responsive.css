@@ -1,0 +1,392 @@
+/* Large & ultra-wide viewports: 1501px – 2200px */
+
+@media (min-width: 1501px) and (max-width: 1800px) {
+  .app-container,
+  .app-topbar {
+    width: min(1320px, calc(100% - 64px));
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .marketing-header-inner,
+  .marketing-header-inner--pro,
+  .marketing-footer-inner {
+    width: min(1360px, calc(100% - 64px));
+  }
+
+  .app-container:not(.landing-page) {
+    padding: 64px 0 40px;
+  }
+
+  .app-container.landing-page {
+    padding-top: 0;
+    padding-bottom: 80px;
+  }
+
+  .landing-page {
+    padding-bottom: 80px;
+  }
+
+  .landing-section {
+    margin-bottom: clamp(64px, 5vw, 96px);
+  }
+
+  .landing-title {
+    font-size: clamp(2.8rem, 4.2vw, 4.5rem);
+  }
+
+  .landing-lead {
+    font-size: 1.12rem;
+    max-width: 680px;
+  }
+
+  .section-title {
+    font-size: clamp(1.85rem, 2.5vw, 2.35rem);
+  }
+
+  .section-sub {
+    max-width: 620px;
+    font-size: 1.02rem;
+  }
+
+  .hero-section h1 {
+    font-size: clamp(2.6rem, 4.5vw, 4.8rem);
+  }
+
+  .stats-grid {
+    gap: 18px;
+  }
+
+  .stat-card {
+    padding: 24px 18px;
+  }
+
+  .stat-value {
+    font-size: 2rem;
+  }
+
+  .pipeline {
+    gap: 20px;
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .pipeline-node {
+    padding: 26px 22px;
+  }
+
+  .feature-grid {
+    gap: 18px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .feature-card {
+    padding: 24px 22px;
+  }
+
+  .quote-grid {
+    gap: 18px;
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .compare-grid {
+    gap: 22px;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .compare-card {
+    padding: 32px 30px;
+  }
+
+  .curated-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .curated-subtitle {
+    max-width: 720px;
+    margin-bottom: 40px;
+  }
+
+  .reviews-masonry {
+    column-count: 4;
+    column-gap: 20px;
+  }
+
+  .reviews-masonry-item {
+    margin-bottom: 20px;
+  }
+
+  .access-tiers-grid {
+    max-width: 1000px;
+    gap: 28px;
+  }
+
+  .access-tier-card {
+    min-height: 400px;
+    padding: 32px;
+  }
+
+  .insight-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .pricing-grid {
+    grid-template-columns: repeat(3, minmax(280px, 1fr));
+    gap: 22px;
+    max-width: 1180px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .planner-card,
+  .result-section {
+    padding: 32px;
+  }
+
+  .chat-thread {
+    max-height: min(520px, 58vh);
+  }
+
+  .marketing-nav--pro {
+    gap: 6px 24px;
+  }
+
+  .marketing-nav-link {
+    font-size: 1.05rem;
+  }
+
+  .marketing-header-inner--pro {
+    gap: 20px 32px;
+    padding: 16px 0;
+  }
+
+  .marketing-footer {
+    padding: 64px 24px 48px;
+  }
+
+  .marketing-footer-grid {
+    gap: 44px 36px;
+  }
+
+  .destination-preview-hero {
+    aspect-ratio: 21 / 8;
+    min-height: 320px;
+    border-radius: 24px;
+  }
+
+  .destination-preview-hero-content {
+    max-width: 760px;
+    padding: 36px 40px;
+  }
+
+  .destination-preview-title {
+    font-size: clamp(2rem, 3vw, 2.75rem);
+  }
+
+  .destination-preview-ai-bar {
+    padding: 22px 28px;
+    gap: 20px;
+  }
+
+  .faq-list {
+    max-width: 780px;
+  }
+
+  .landing-cta-final {
+    padding: 48px 32px;
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .home-cta-primary,
+  .home-cta-secondary {
+    padding: 15px 26px;
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1801px) and (max-width: 2200px) {
+  .app-container,
+  .app-topbar {
+    width: min(1480px, calc(100% - 80px));
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .marketing-header-inner,
+  .marketing-header-inner--pro,
+  .marketing-footer-inner {
+    width: min(1520px, calc(100% - 80px));
+  }
+
+  .app-container:not(.landing-page) {
+    padding: 72px 0 48px;
+  }
+
+  .app-container.landing-page {
+    padding-top: 0;
+  }
+
+  .landing-title {
+    font-size: clamp(3rem, 3.8vw, 4.8rem);
+  }
+
+  .landing-lead {
+    font-size: 1.15rem;
+    max-width: 720px;
+  }
+
+  .hero-section h1 {
+    font-size: clamp(2.8rem, 4vw, 5.2rem);
+  }
+
+  .stats-grid {
+    gap: 22px;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .stat-value {
+    font-size: 2.15rem;
+  }
+
+  .pipeline {
+    gap: 24px;
+    max-width: 1400px;
+  }
+
+  .pipeline-node h3 {
+    font-size: 1.2rem;
+  }
+
+  .feature-grid {
+    gap: 22px;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .quote-grid {
+    gap: 22px;
+    max-width: 1400px;
+  }
+
+  .compare-grid {
+    max-width: 1200px;
+    gap: 26px;
+  }
+
+  .curated-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .destination-card-title {
+    font-size: 1.42rem;
+  }
+
+  .reviews-masonry {
+    column-count: 5;
+    column-gap: 22px;
+    max-width: 1480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .access-tiers-grid {
+    max-width: 1080px;
+    gap: 32px;
+  }
+
+  .access-tier-price-value {
+    font-size: 2.4rem;
+  }
+
+  .insight-grid {
+    grid-template-columns: repeat(3, minmax(320px, 1fr));
+    gap: 22px;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .pricing-grid {
+    max-width: 1280px;
+    gap: 24px;
+  }
+
+  .planner-card--main {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .result-section {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .marketing-footer-grid {
+    gap: 48px 40px;
+  }
+
+  .destination-preview-hero {
+    min-height: 360px;
+    max-width: 1480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .destination-preview-panel,
+  .destination-preview-ai-bar {
+    max-width: 1480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .tag-cloud {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .pricing-teaser {
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 44px 36px;
+  }
+
+  .marquee-track {
+    font-size: 0.82rem;
+  }
+}
+
+/* Keep hero / marketing copy readable — don't stretch prose edge-to-edge */
+@media (min-width: 1501px) and (max-width: 2200px) {
+  .landing-hero,
+  .hero-section--landing {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .steps-list--landing {
+    max-width: 880px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
