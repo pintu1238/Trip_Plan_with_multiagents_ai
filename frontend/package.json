@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "node .next/standalone/server.js",
     "lint": "eslint",
     "fetch-destination-images": "node scripts/fetch-destination-images.mjs --force",
     "optimize-destination-images": "python scripts/optimize-destination-jpegs.py"
