@@ -1,3 +1,5 @@
+import asyncio
+import logging
 from contextlib import asynccontextmanager
 
 from dotenv import load_dotenv
@@ -13,10 +15,20 @@ from tripmate_api.api.routes import auth, health, pages, root, travel, trips
 from tripmate_api.config import get_settings
 
 
+logger = logging.getLogger(__name__)
+
+
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    run_migrations()
+    async def _run_migrations() -> None:
+        try:
+            await asyncio.to_thread(run_migrations)
+        except Exception:
+            logger.exception("Database migrations failed during startup")
+
+    migration_task = asyncio.create_task(_run_migrations())
     yield
+    migration_task.cancel()
 
 
 def create_app() -> FastAPI:

@@ -11,7 +11,9 @@ services:
       - key: API_HOST
         value: 0.0.0.0
       - key: DATABASE_URL
-        sync: false
+        fromDatabase:
+          name: trip_ai
+          property: connectionString
       - key: GROQ_API_KEY
         sync: false
       - key: GROQ_MODEL

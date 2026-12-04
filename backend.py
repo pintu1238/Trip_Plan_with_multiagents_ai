@@ -26,9 +26,11 @@ from langchain_groq import ChatGroq
 from tools.tavily_tool import tavily_search
 from tools.flight_tool import search_flights
 
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-if not GROQ_API_KEY:
-    raise ValueError("GROQ_API_KEY environment variable is not set.")
+def _require_groq_api_key() -> str:
+    key = os.getenv("GROQ_API_KEY", "").strip()
+    if not key:
+        raise ValueError("GROQ_API_KEY environment variable is not set.")
+    return key
 
 
 def get_groq_model() -> str:
@@ -69,7 +71,7 @@ def get_llm(model: str | None = None) -> ChatGroq:
     if model_id not in _llm_cache:
         _llm_cache[model_id] = ChatGroq(
             model=model_id,
-            api_key=GROQ_API_KEY,
+            api_key=_require_groq_api_key(),
             temperature=0.4,
         )
     return _llm_cache[model_id]

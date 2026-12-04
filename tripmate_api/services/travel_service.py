@@ -1,6 +1,5 @@
 import os
 
-from backend import run_travel_agent
 from db.trips import upsert_trip_from_plan
 from db.usage import log_usage_event
 from tripmate_api.utils.threads import normalize_guest_thread_id, normalize_thread_id
@@ -24,6 +23,8 @@ def execute_travel_plan(
         normalized_thread = normalize_guest_thread_id(thread_id)
         origin = default_origin
         mode = "guest"
+
+    from backend import run_travel_agent
 
     result = run_travel_agent(
         user_input=user_message,
