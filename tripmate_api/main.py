@@ -6,15 +6,11 @@ load_dotenv()
 
 from db.migrate import run_migrations
 
-run_migrations()
-
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from tripmate_api.api.routes import auth, health, pages, root, travel, trips
 from tripmate_api.config import get_settings
-
-get_settings()
 
 
 @asynccontextmanager
