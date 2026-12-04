@@ -1,5 +1,5 @@
 import os
-from urllib.parse import urlparse
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 import psycopg
 from psycopg.rows import dict_row
@@ -11,16 +11,19 @@ def get_database_url() -> str:
     database_url = os.getenv("DATABASE_URL")
     if not database_url:
         raise ValueError("DATABASE_URL environment variable is not set.")
-    if "sslmode=" not in database_url:
-        separator = "&" if "?" in database_url else "?"
+
+    parsed = urlparse(database_url)
+    query = dict(parse_qsl(parsed.query, keep_blank_values=True))
+    if "sslmode" not in query:
         explicit = os.getenv("DATABASE_SSLMODE")
         if explicit:
             sslmode = explicit
         else:
-            host = (urlparse(database_url).hostname or "").lower()
+            host = (parsed.hostname or "").lower()
             sslmode = "disable" if host in _LOCAL_DB_HOSTS else "require"
-        database_url += f"{separator}sslmode={sslmode}"
-    return database_url
+        query["sslmode"] = sslmode
+
+    return urlunparse(parsed._replace(query=urlencode(query)))
 
 
 def connect():
