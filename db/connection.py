@@ -7,13 +7,32 @@ from psycopg.rows import dict_row
 _LOCAL_DB_HOSTS = frozenset({"localhost", "127.0.0.1", "::1", "db"})
 
 
+def _sanitize_database_url(database_url: str) -> str:
+    url = database_url.strip()
+    if "://" in url:
+        scheme, rest = url.split("://", 1)
+        while "??" in rest:
+            rest = rest.replace("??", "?")
+        rest = rest.replace("?&", "?")
+        while rest.endswith(("?", "&")):
+            rest = rest[:-1]
+        url = f"{scheme}://{rest}"
+    return url
+
+
 def get_database_url() -> str:
     database_url = os.getenv("DATABASE_URL")
     if not database_url:
         raise ValueError("DATABASE_URL environment variable is not set.")
 
+    database_url = _sanitize_database_url(database_url)
+
     parsed = urlparse(database_url)
-    query = dict(parse_qsl(parsed.query, keep_blank_values=True))
+    query = {
+        k.lstrip("?"): v
+        for k, v in parse_qsl(parsed.query, keep_blank_values=True)
+        if k.lstrip("?")
+    }
     if "sslmode" not in query:
         explicit = os.getenv("DATABASE_SSLMODE")
         if explicit:
